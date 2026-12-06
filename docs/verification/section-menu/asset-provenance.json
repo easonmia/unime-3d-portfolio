@@ -1,0 +1,26 @@
+[
+  {
+    "file": "public/media/library/newsletter-desktop.png",
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/promo-newsletter-popup/previews/promo-popup-desktop.png",
+    "sha256": "3c030a36026498dac148b2ca9abf5755ed4f969850ac71c6405db4eb57867d81",
+    "byte_identical": true
+  },
+  {
+    "file": "public/media/library/newsletter-mobile.png",
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/promo-newsletter-popup/previews/promo-popup-mobile.png",
+    "sha256": "1a2b0562bb6dce8ce745d17ea0e508733d7eac5f33e97df5768648e54cc04979",
+    "byte_identical": true
+  },
+  {
+    "file": "public/media/library/cart-drawer-desktop.png",
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-product-drawer-desktop.png",
+    "sha256": "ae9976d141fc262dfa5f98db5aa0073ab877baf348676442ef278032dfa3cec1",
+    "byte_identical": true
+  },
+  {
+    "file": "public/media/library/cart-drawer-mobile.png",
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-product-drawer-mobile.png",
+    "sha256": "016ed4b5f1d70e23d63b5935161afc103e74f3ba20d04621e7cbde21c81b20b1",
+    "byte_identical": true
+  }
+]

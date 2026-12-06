@@ -1,0 +1,239 @@
+.header,
+.quickLinks {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.header {
+  --glass: color-mix(in srgb, var(--color-surface) 78%, transparent);
+  --inset: clamp(var(--space-3), 2.4vw, var(--space-7));
+  inset: var(--inset) var(--inset) auto;
+}
+
+.topBar,
+.toolToggle,
+.toolRail > *,
+.menu {
+  border: 1px solid var(--color-border);
+  background: var(--glass);
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.topBar,
+.menu,
+.toolToggle {
+  backdrop-filter: blur(12px);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 60px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-medium);
+}
+
+.brand,
+.actions,
+.toolDock,
+.toolRail,
+.quickLinks {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.brand {
+  min-width: 0;
+  line-height: 1.15;
+  h1 {
+    font-size: clamp(0.875rem, 3.35vw, 1.125rem);
+    font-weight: 650;
+    letter-spacing: -0.035em;
+  }
+  p {
+    margin-top: var(--space-1);
+    color: var(--color-text-muted);
+    font-size: 0.6875rem;
+  }
+}
+
+.mark {
+  flex: none;
+  width: 29px;
+}
+
+.icon {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+}
+
+.actions {
+  pointer-events: auto;
+  > button {
+    border-radius: var(--radius-pill);
+    background: color-mix(in srgb, var(--color-surface) 48%, transparent);
+  }
+}
+
+.menuToggle,
+.toolToggle {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  pointer-events: auto;
+  &:hover {
+    color: var(--color-primary);
+  }
+}
+
+.menuToggle .icon {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.menu {
+  position: absolute;
+  z-index: 1;
+  top: calc(60px + var(--space-3));
+  right: 0;
+  min-width: 12rem;
+  padding: var(--space-2);
+  border-radius: var(--radius-medium);
+  pointer-events: auto;
+  a,
+  button {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 44px;
+    padding: var(--space-1) var(--space-3);
+    border: 0;
+    border-radius: var(--radius-small);
+    background: transparent;
+    color: var(--color-text);
+    font-size: 0.875rem;
+    text-align: left;
+    text-decoration: none;
+    &:hover {
+      background: var(--color-surface-muted);
+    }
+  }
+  button {
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+  }
+}
+
+.toolDock {
+  gap: 0;
+  margin-top: var(--space-2);
+}
+
+.toolClip {
+  overflow: hidden;
+  min-width: 0;
+}
+
+.toolRail {
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: var(--space-2);
+  white-space: nowrap;
+  pointer-events: auto;
+  transition:
+    transform var(--motion-normal) var(--motion-ease),
+    opacity var(--motion-normal) var(--motion-ease);
+
+  &[data-expanded='false'] {
+    transform: translateX(-100%);
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.toolRail > *,
+.quickLinks a {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  color: var(--color-text);
+  font-size: 0.8125rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.toolRail > * {
+  &:hover,
+  &[aria-pressed='true'] {
+    background: var(--color-surface-muted);
+  }
+  &[aria-pressed='true'] {
+    border-color: var(--color-text-muted);
+  }
+}
+
+.quickLinks {
+  right: clamp(var(--space-3), 2.4vw, var(--space-7));
+  bottom: max(var(--space-4), env(safe-area-inset-bottom));
+  gap: var(--space-3);
+  a {
+    padding-inline: var(--space-4);
+    border: 1px solid var(--color-text-muted);
+    background: color-mix(in srgb, var(--color-surface) 78%, transparent);
+    pointer-events: auto;
+    &:hover {
+      background: var(--color-surface-muted);
+    }
+    &:last-child {
+      border-color: var(--color-primary);
+      color: var(--color-on-primary);
+      background: var(--color-primary);
+      &:hover {
+        background: var(--color-primary-hover);
+      }
+    }
+  }
+}
+
+@media (max-width: 420px) {
+  .topBar {
+    padding-inline: var(--space-2);
+  }
+  .mark {
+    width: 23px;
+  }
+  .brand,
+  .actions {
+    gap: var(--space-1);
+  }
+  .toolRail > * {
+    gap: var(--space-1);
+  }
+}
+
+@media (max-width: 350px) {
+  .brand h1 {
+    font-size: 0.75rem;
+  }
+  .actions > button:first-child {
+    gap: var(--space-1);
+    padding-inline: var(--space-2);
+  }
+}

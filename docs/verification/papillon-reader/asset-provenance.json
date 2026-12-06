@@ -1,0 +1,30 @@
+[
+  {
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-papillon-garden/source/sections/unime-papillon-garden.liquid",
+    "file": "src/data/resources/papillon/unime-papillon-garden.liquid",
+    "bytes": 7288,
+    "sha256": "64c22493f0ab30bf0224f04067747fdcaa8123310323e459ab761acc40332b65",
+    "byte_identical": true
+  },
+  {
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-papillon-garden/source/assets/unime-papillon-garden.css",
+    "file": "src/data/resources/papillon/unime-papillon-garden.css.txt",
+    "bytes": 6685,
+    "sha256": "08733d22c0d774ae2de5acd268953824a470257e0b0bc9f92ad40b419a1054d3",
+    "byte_identical": true
+  },
+  {
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/idea-系列全集/Papillon Garden/Papillon Garden宣传图/desktop-design.png",
+    "file": "public/media/library/papillon-desktop.png",
+    "bytes": 2435626,
+    "sha256": "fa6194c013eb0d47dc68863768c0aaa4608c42d08ed0e8cbe6af3442a31168b6",
+    "byte_identical": true
+  },
+  {
+    "source": "/Users/weipeisen/Desktop/Code-代码相关/Unime-nails/idea-系列全集/Papillon Garden/Papillon Garden宣传图/mobile-design.png",
+    "file": "public/media/library/papillon-mobile.png",
+    "bytes": 2698654,
+    "sha256": "c2cef4aeb2ed06a9f115a8b58e752efdc8bd720eb2b9b404a13902a21ce759d8",
+    "byte_identical": true
+  }
+]

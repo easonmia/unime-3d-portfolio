@@ -1,0 +1,13 @@
+# 本地依赖、构建结果、缓存和私密配置不进入版本库。
+node_modules/
+dist/
+coverage/
+.npm-cache/
+.cache/
+.superpowers/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+*.local

@@ -1,0 +1,7 @@
+// 内容面板不依赖场景和路由，可用于后续简历、作品和资源详情。
+.panel {
+  padding: clamp(1.5rem, 4vw, 3rem);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  border-radius: var(--radius-medium);
+}

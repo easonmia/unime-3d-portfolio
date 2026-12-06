@@ -1,0 +1,38 @@
+// Sass 只负责构建时色板；CSS 变量支持运行时更新。
+@use './tokens/colors';
+@use './tokens/spacing';
+@use './tokens/typography';
+@use './tokens/motion';
+@use './tokens/radius';
+
+:root {
+  color-scheme: light;
+  --color-canvas: #{colors.$canvas};
+  --color-surface: #{colors.$surface};
+  --color-surface-muted: #{colors.$surface-muted};
+  --color-text: #{colors.$text};
+  --color-text-muted: #{colors.$text-muted};
+  --color-primary: #{colors.$primary};
+  --color-primary-hover: #{colors.$primary-hover};
+  --color-on-primary: #{colors.$on-primary};
+  --color-border: #{colors.$border};
+  --color-accent: #{colors.$accent};
+  --color-accent-soft: #{colors.$accent-soft};
+  --color-overlay: #{colors.$overlay};
+  --color-shadow: #{colors.$shadow};
+  @each $name, $value in spacing.$scale {
+    --space-#{$name}: #{$value};
+  }
+  --font-body: #{typography.$body};
+  --font-display: #{typography.$display};
+  --font-mono: #{typography.$mono};
+  --font-small: #{typography.$small};
+  --font-body-size: #{typography.$body-size};
+  --motion-fast: #{motion.$fast};
+  --motion-normal: #{motion.$normal};
+  --motion-ease: #{motion.$ease};
+  --radius-small: #{radius.$small};
+  --radius-medium: #{radius.$medium};
+  --radius-large: #{radius.$large};
+  --radius-pill: #{radius.$pill};
+}

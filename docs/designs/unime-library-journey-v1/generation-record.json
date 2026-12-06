@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-03",
+  "tool": "built-in image_gen",
+  "scope": "design only, no production code changes",
+  "images_in_display_order": [
+    {
+      "file": "01-project-frame.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-7f0a075f-7c14-46d1-a972-6b5a3141e9ef.png",
+      "sha256": "9c4c491405d830ac33de07bf76c24205bde37992c3644d66d09b58229ec8e074",
+      "size": [
+        1487,
+        1058
+      ]
+    },
+    {
+      "file": "02-resource-index.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-8721e474-076e-453e-a6ad-72b4ac6fee7e.png",
+      "sha256": "9d789d52947b6c217490a7314f245475dcb16ef41df9acfc561cbfad99ec7ba2",
+      "size": [
+        1487,
+        1058
+      ]
+    },
+    {
+      "file": "03-resource-reading.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-e577d8c8-c56a-472b-aa2d-77dfd2ab523f.png",
+      "sha256": "5fde61b692e15b8e30172472e09a5722591dc16f22ea07034d5dc0b4d5eeacde",
+      "size": [
+        1487,
+        1058
+      ]
+    }
+  ],
+  "limitations": [
+    "Conceptual UI, no verified animation or exact geometry",
+    "GitHub connector returned 404; local checkout is the content source",
+    "Campaign artwork is not a storefront screenshot; fixture previews are not Shopify production evidence",
+    "Generated thumbnail mappings and code glyphs must be replaced with exact assets/text at implementation"
+  ]
+}

@@ -1,0 +1,55 @@
+// 各内容路由暂时共用此占位布局，不提前实现作品库或询价功能。
+.page {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 6rem) 0;
+}
+.eyebrow {
+  color: var(--color-accent);
+  font-size: 0.7rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+.title {
+  margin-top: var(--space-4);
+  font: 400 clamp(2.2rem, 5vw, 3.8rem)/1.4 var(--font-display);
+  letter-spacing: -0.04em;
+}
+.description {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-size: 1rem;
+}
+.panel {
+  position: relative;
+  overflow: hidden;
+  margin-top: var(--space-7);
+}
+.number {
+  display: block;
+  color: var(--color-text-muted);
+  font: italic 2.5rem/1 var(--font-display);
+}
+.status {
+  margin-top: var(--space-5);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.detail {
+  max-width: 38em;
+  margin-top: var(--space-3);
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+.footnote {
+  margin-top: var(--space-5);
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}

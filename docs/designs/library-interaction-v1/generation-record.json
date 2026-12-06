@@ -1,0 +1,28 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "design exploration only; no app implementation",
+  "target_dimensions": "1440 x 1024 desktop concept",
+  "images": [
+    {
+      "display_order": 1,
+      "concept": "分类藏书",
+      "file": "01-category-volumes.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-dd9a5d96-3880-4964-97d7-2e8f7a957e1b.png",
+      "sha256": "191d3a300d0ce4c4c117697fd2381dabe420c934664742e9de2fd45d2577b788"
+    },
+    {
+      "display_order": 2,
+      "concept": "开放阅读",
+      "file": "02-reading-shelf.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-f3101095-5707-463c-901b-28faf2035c8e.png",
+      "sha256": "ee859274cad1929956207bc1bbb1fe1805c8b744a998eb350d161b491d07a493"
+    },
+    {
+      "display_order": 3,
+      "concept": "资源档案",
+      "file": "03-resource-index.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-a270e4a4-d500-4d7d-b739-f943606af4f1.png",
+      "sha256": "e85797a2d993f409e2bfef6f6c70c86ec80259befe5838ce8cafd02a42162226"
+    }
+  ]
+}

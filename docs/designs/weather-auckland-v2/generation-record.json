@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-24",
+  "method": "built-in imagegen",
+  "reference": "../2026-10-24-room-website-concept-v1.png",
+  "exterior_master": "01-morning-clear.png",
+  "landmark_reference": "https://skycityauckland.co.nz/sky-tower/",
+  "outputs": [
+    {
+      "image": "01-morning-clear.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2496078,
+      "sha256": "76ed0154bb054d01eb72828103e921b7e0b178752221cbe6776de02d37f7e7c0",
+      "prompt": "prompts/01-morning-clear.txt",
+      "master": null
+    },
+    {
+      "image": "02-overcast.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2361937,
+      "sha256": "e27c6cb038939a0648171dea313a47c1632c7855b0e26a3e25cba2e78a44413c",
+      "prompt": "prompts/02-overcast.txt",
+      "master": "01-morning-clear.png"
+    },
+    {
+      "image": "03-rainy-day.png",
+      "width": 1584,
+      "height": 993,
+      "bytes": 2496398,
+      "sha256": "53ec749382ba963af11be892d458f3ffb70d33c2471e1c0a3987b41b654a7657",
+      "prompt": "prompts/03-rainy-day.txt",
+      "master": "01-morning-clear.png",
+      "attempts": 2,
+      "correction_prompt": "prompts/03-rainy-day-correction.txt",
+      "correction_target": "attempts/03-rainy-day-attempt-1.png"
+    },
+    {
+      "image": "04-night-gaming.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2321072,
+      "sha256": "e7e2f43b5079b7ada35bb1e14cdd9181c6f53f7c1cacef947c02863d6d6ac6e6",
+      "prompt": "prompts/04-night-gaming.txt",
+      "master": "01-morning-clear.png"
+    }
+  ],
+  "runtime_code_changed": false,
+  "qa_notes": [
+    "Major landmark and room composition visually compared, not pixel-identical frames.",
+    "Rain correction restores empty UI surround; dimensions 1584x993 vs 1586x992 for other views.",
+    "Minor illumination dots and fine generative details may differ."
+  ]
+}

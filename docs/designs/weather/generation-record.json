@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-24",
+  "method": "built-in imagegen",
+  "reference": "../2026-10-24-room-website-concept-v1.png",
+  "outputs": [
+    {
+      "image": "01-morning-clear.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2556391,
+      "sha256": "f3b23414d6b8a768ccbddeea888e19c7a53601c57146a71a84f1d462ed6e3ba4",
+      "prompt": "prompts/01-morning-clear.txt"
+    },
+    {
+      "image": "02-overcast.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2442256,
+      "sha256": "9fb54f39a2f1f3c378ab68f89886802df3289715919cbb9031858a5179d4c616",
+      "prompt": "prompts/02-overcast.txt"
+    },
+    {
+      "image": "03-rainy-day.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2714300,
+      "sha256": "a95c6228d7e3864ed12ed8e6dbfb36157a07a1fed3dd8f782f9ef5a33c050fd2",
+      "prompt": "prompts/03-rainy-day.txt"
+    },
+    {
+      "image": "04-night-gaming.png",
+      "width": 1586,
+      "height": 992,
+      "bytes": 2325862,
+      "sha256": "0cbc764263fedc8e53b25a10b58facc5bc82c08157d86ba38ac9161158211e16",
+      "prompt": "prompts/04-night-gaming.txt"
+    }
+  ],
+  "runtime_code_changed": false
+}

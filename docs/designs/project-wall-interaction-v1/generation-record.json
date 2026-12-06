@@ -1,0 +1,25 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "three sequential states of the already approved visual language; no application edits",
+  "date": "2026-10-25",
+  "images": [
+    {
+      "state": "靠近展示墙",
+      "file": "01-approach-wall.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-fdce6744-327c-451b-b21e-5ef25f675a80.png",
+      "sha256": "03b0422e05e6da1f09cf5aa76c60ec527ce403d19dd461794e0c834781105c49"
+    },
+    {
+      "state": "悬浮预备",
+      "file": "02-hover-project.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-42a28755-5aed-4c54-868d-2419e5a04768.png",
+      "sha256": "a69e964c2aa926c7f7027fb40902e29274b74d4a0ac51dd68bd39827a5c33f6a"
+    },
+    {
+      "state": "作品居中展开",
+      "file": "03-open-project.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-0fa5d0b2-9ea7-4e23-85fe-43ce35b330f4.png",
+      "sha256": "80af317db0199b2200a9aa6a62eb23e7974c458670480d0184a0326966ffa763"
+    }
+  ]
+}

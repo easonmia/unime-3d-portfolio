@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "intent": "spatial layout reference only; actual model unchanged",
+  "source_of_truth": "current-model-reference.png and current source transforms",
+  "known_limit": "Generated references can drift in minor props/background/reflections; not coordinate-accurate runtime proof. Preserve the existing actual single skyline model.",
+  "images": [
+    {
+      "file": "01-layout-proposal.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-bd180f17-b5b6-47e8-ba00-021e7d434ad6.png",
+      "sha256": "227aadd431c87594a2662d8f2dff1915628add0a325525316c1fde38d1e62e26"
+    },
+    {
+      "file": "02-focus-proposal.png",
+      "source": "/Users/weipeisen/.codex/generated_images/01a16ced-d8fb-7301-a801-275a471df80a/exec-cae3788c-09eb-45ba-af85-772bb2c35260.png",
+      "sha256": "f718c9ba57efb4c2c7f00c0249b1d5d490600f7caa88074a0b730d41933c0c21"
+    }
+  ]
+}
