@@ -19,22 +19,16 @@ Build a room from independent meshes with predictable metre-scale placement and 
 - [src/scene/camera/cameraCommands.ts](../../../src/scene/camera/cameraCommands.ts)
 - [src/scene/camera/cameraPresets.ts](../../../src/scene/camera/cameraPresets.ts)
 
-Snapshot `79fdb1d` contains this source together with the other implemented stages. These links describe current code, with historical stage reconstruction pending separate evidence.
-
 ## Design and runtime evidence
 
 - [docs/portfolio/images/room-desktop.jpg](../../../docs/portfolio/images/room-desktop.jpg)
 - [docs/designs/desk-bookshelf-gap-v3/desk-bookshelf-clear-gap.png](../../../docs/designs/desk-bookshelf-gap-v3/desk-bookshelf-clear-gap.png)
-
-Images under `docs/designs` are concepts or earlier iterations. `docs/portfolio/images` contains current runtime captures. Historical verification captures retain their earlier UI and names.
 
 ## Verification
 
 - [src/scene/model.test.ts](../../../src/scene/model.test.ts)
 - [src/scene/camera/cameraCommands.test.ts](../../../src/scene/camera/cameraCommands.test.ts)
 - [src/scene/camera/cameraPresets.test.ts](../../../src/scene/camera/cameraPresets.test.ts)
-
-Implemented modules are covered by the repository checks documented in the root README. Automated tests and real-browser checks provide different evidence.
 
 ## Interview discussion
 

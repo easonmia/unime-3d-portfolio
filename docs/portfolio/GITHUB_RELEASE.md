@@ -36,7 +36,7 @@ These are recommended review paths, not claims about a particular employer’s s
 - [ ] Measure loading, rendering and keyboard/touch use on target devices.
 - [ ] Add release notes and tag the reviewed public candidate.
 
-No CI, hosted demo or GitHub repository has been created by this documentation work. The checkpoint is local, and Git currently has no configured remote.
+The private GitHub repository `easonmia/unime-3d-portfolio` now stores both original commits and checkpoint tags on its `main` branch. `origin` is configured locally. A hosted demo, remote CI and a reviewed public release remain pending.
 
 ## Local checkpoint and history
 

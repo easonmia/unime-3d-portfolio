@@ -17,6 +17,7 @@ The first repository commit is **79fdb1d0d5a22442d11bfcee04d43a570455e7fe**, tag
 
 ## Supporting evidence
 
+- [Engineering skills and evidence](ENGINEERING_EVIDENCE.md)
 - [Case study](CASE_STUDY.md)
 - [GitHub publication checklist](GITHUB_RELEASE.md)
 - [Asset provenance index](ASSETS.md)

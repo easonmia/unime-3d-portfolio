@@ -20,20 +20,14 @@ Connect reusable Shopify work to previews, implementation explanations and proje
 - [src/features/library/ResourceReader.tsx](../../../src/features/library/ResourceReader.tsx)
 - [src/features/library/ResourceMenu.tsx](../../../src/features/library/ResourceMenu.tsx)
 
-Snapshot `79fdb1d` contains this source together with the other implemented stages. These links describe current code, with historical stage reconstruction pending separate evidence.
-
 ## Design and runtime evidence
 
 - [docs/designs/unime-library-journey-v1/02-resource-index.png](../../../docs/designs/unime-library-journey-v1/02-resource-index.png)
 - [docs/designs/unime-library-journey-v1/03-resource-reading.png](../../../docs/designs/unime-library-journey-v1/03-resource-reading.png)
 
-Images under `docs/designs` are concepts or earlier iterations. `docs/portfolio/images` contains current runtime captures. Historical verification captures retain their earlier UI and names.
-
 ## Verification
 
 - [src/features/library/ResourceFlow.test.tsx](../../../src/features/library/ResourceFlow.test.tsx)
-
-Implemented modules are covered by the repository checks documented in the root README. Automated tests and real-browser checks provide different evidence.
 
 ## Interview discussion
 

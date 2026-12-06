@@ -18,22 +18,16 @@ Turn scene objects into usable entry points with keyboard and ordinary HTML equi
 - [src/scene/interaction/bookAnimation.ts](../../../src/scene/interaction/bookAnimation.ts)
 - [src/scene/objects/ReadingVolume.tsx](../../../src/scene/objects/ReadingVolume.tsx)
 
-Snapshot `79fdb1d` contains this source together with the other implemented stages. These links describe current code, with historical stage reconstruction pending separate evidence.
-
 ## Design and runtime evidence
 
 - [docs/verification/spatial-inspection/01-shelf-focus.png](../../../docs/verification/spatial-inspection/01-shelf-focus.png)
 - [docs/verification/spatial-inspection/02-book-open.png](../../../docs/verification/spatial-inspection/02-book-open.png)
-
-Images under `docs/designs` are concepts or earlier iterations. `docs/portfolio/images` contains current runtime captures. Historical verification captures retain their earlier UI and names.
 
 ## Verification
 
 - [src/scene/interaction/hotspots.test.ts](../../../src/scene/interaction/hotspots.test.ts)
 - [src/scene/interaction/bookAnimation.test.ts](../../../src/scene/interaction/bookAnimation.test.ts)
 - [src/scene/interaction/spatialInspection.test.tsx](../../../src/scene/interaction/spatialInspection.test.tsx)
-
-Implemented modules are covered by the repository checks documented in the root README. Automated tests and real-browser checks provide different evidence.
 
 ## Interview discussion
 

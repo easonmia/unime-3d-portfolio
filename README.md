@@ -2,13 +2,14 @@
 
 An interactive 3D portfolio built with React, TypeScript and React Three Fiber. Visitors can explore a room, approach its project wall or bookshelf, and open readable project case studies and Shopify resources.
 
-**Status** — working local prototype, reviewed on 6 December 2026. Public demo and remote repository are pending configuration.
+**Status** — working local prototype, reviewed on 6 December 2026. Source is backed up in the private GitHub repository `easonmia/unime-3d-portfolio`. A public demo remains pending.
 
 ![Actual desktop room](docs/portfolio/images/room-desktop.jpg)
 
 ## Start reviewing
 
 - [Feature and development-stage guide](docs/portfolio/README.md) links each feature to its source, design references, tests and remaining work.
+- [Engineering skills and evidence](docs/portfolio/ENGINEERING_EVIDENCE.md) maps skills to specific code and checks.
 - [Engineering case study](docs/portfolio/CASE_STUDY.md) explains architecture, interaction decisions and a reproduced hover defect.
 - [Publication checklist](docs/portfolio/GITHUB_RELEASE.md) covers the employer-facing repository, demo, media and attribution.
 - [Architecture](docs/ARCHITECTURE.md) explains the scene and HTML boundaries.

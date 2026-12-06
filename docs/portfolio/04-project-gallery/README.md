@@ -20,22 +20,16 @@ Show separate projects on a physical wall and open media and case-study content.
 - [src/features/projects/ProjectDetail.tsx](../../../src/features/projects/ProjectDetail.tsx)
 - [src/data/projects/unimeNail.ts](../../../src/data/projects/unimeNail.ts)
 
-Snapshot `79fdb1d` contains this source together with the other implemented stages. These links describe current code, with historical stage reconstruction pending separate evidence.
-
 ## Design and runtime evidence
 
 - [docs/portfolio/images/gallery-desktop.jpg](../../../docs/portfolio/images/gallery-desktop.jpg)
 - [docs/designs/project-gallery-multi-project-detail.jpg](../../../docs/designs/project-gallery-multi-project-detail.jpg)
-
-Images under `docs/designs` are concepts or earlier iterations. `docs/portfolio/images` contains current runtime captures. Historical verification captures retain their earlier UI and names.
 
 ## Verification
 
 - [src/scene/config/galleryFrames.test.ts](../../../src/scene/config/galleryFrames.test.ts)
 - [src/features/projects/ProjectFlow.test.tsx](../../../src/features/projects/ProjectFlow.test.tsx)
 - [src/features/projects/ProjectMedia.test.tsx](../../../src/features/projects/ProjectMedia.test.tsx)
-
-Implemented modules are covered by the repository checks documented in the root README. Automated tests and real-browser checks provide different evidence.
 
 ## Interview discussion
 
