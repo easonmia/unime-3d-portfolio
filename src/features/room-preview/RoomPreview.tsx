@@ -6,13 +6,14 @@ import styles from './RoomPreview.module.scss';
 
 interface Props {
   loading?: boolean;
+  unavailable?: boolean;
   onRetry: () => void;
   onContinue: () => void;
 }
 
 // This is a labeled capture of the real room, not a substitute WebGL scene.
 // Route links work independently of the renderer, image and JavaScript chunk loading.
-export function RoomPreview({ loading = false, onRetry, onContinue }: Props) {
+export function RoomPreview({ loading = false, unavailable = false, onRetry, onContinue }: Props) {
   const { locale } = useLanguage();
   const zh = locale === 'zh';
   const [imageFailed, setImageFailed] = useState(false);
@@ -56,11 +57,15 @@ export function RoomPreview({ loading = false, onRetry, onContinue }: Props) {
           <p role="status">
             {loading
               ? zh
-                ? '3D 房间正在加载，你可以随时开始浏览。'
-                : 'The 3D room is loading. You can explore right away.'
-              : zh
-                ? '轻量浏览模式 · 所有作品与联系入口仍可使用。'
-                : 'Lightweight view · Projects, the library and contact remain available.'}
+                ? '正在加载 3D 房间，你可以随时开始浏览。'
+                : 'Preparing the 3D room… You can explore right away.'
+              : unavailable
+                ? zh
+                  ? '房间预览模式 · 当前浏览器暂未能启动 3D，你仍可完整浏览项目与内容。'
+                  : 'Room preview mode · The 3D room couldn’t start in this browser. You can still explore all projects and content.'
+                : zh
+                  ? '轻量浏览模式 · 所有作品与联系入口仍可使用。'
+                  : 'Lightweight view · Projects, the library and contact remain available.'}
           </p>
           <Button variant="outline" onClick={loading ? onContinue : onRetry}>
             {loading ? (zh ? '继续轻量浏览' : 'Continue without 3D') : zh ? '尝试 3D' : 'Try 3D'}

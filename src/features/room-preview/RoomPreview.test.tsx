@@ -4,12 +4,17 @@ import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it, vi } from 'vitest';
 import { RoomPreview } from './RoomPreview';
 
-function setup(loading = false) {
+function setup(loading = false, unavailable = false) {
   const onRetry = vi.fn();
   const onContinue = vi.fn();
   render(
     <MemoryRouter>
-      <RoomPreview loading={loading} onRetry={onRetry} onContinue={onContinue} />
+      <RoomPreview
+        loading={loading}
+        unavailable={unavailable}
+        onRetry={onRetry}
+        onContinue={onContinue}
+      />
     </MemoryRouter>,
   );
   return { onRetry, onContinue };
@@ -35,4 +40,24 @@ describe('room preview independent of WebGL', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Try 3D' }));
     expect(onRetry).toHaveBeenCalledOnce();
   });
+});
+
+it('explains a failed startup without declaring the device unsupported', () => {
+  setup(false, true);
+  expect(screen.getByRole('status')).toHaveTextContent(
+    'The 3D room couldn’t start in this browser',
+  );
+  expect(screen.getByRole('status')).toHaveTextContent(
+    'You can still explore all projects and content',
+  );
+});
+it('does not describe loading or voluntary lightweight mode as a failure', () => {
+  setup(true);
+  expect(screen.getByRole('status')).toHaveTextContent('Preparing the 3D room');
+  expect(screen.getByRole('status')).not.toHaveTextContent('couldn’t start');
+});
+it('keeps voluntary lightweight mode neutral', () => {
+  setup();
+  expect(screen.getByRole('status')).toHaveTextContent('Lightweight view');
+  expect(screen.getByRole('status')).not.toHaveTextContent('couldn’t start');
 });

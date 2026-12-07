@@ -144,7 +144,13 @@ export function RoomExperience() {
     setGeneration((n) => n + 1);
     setMode(supportsWebGL() ? 'webgl' : 'unavailable');
   }
-  const fallback = <RoomPreview onRetry={retry} onContinue={() => setMode('plain')} />;
+  const fallback = (
+    <RoomPreview
+      unavailable={mode === 'unavailable'}
+      onRetry={retry}
+      onContinue={() => setMode('plain')}
+    />
+  );
 
   return (
     <section
