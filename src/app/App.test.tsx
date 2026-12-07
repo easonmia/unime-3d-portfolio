@@ -29,9 +29,21 @@ describe('accessible foundation routes', () => {
     expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument();
   });
 
-  it('keeps readable navigation when WebGL is unavailable, without using the concept image as the room', () => {
+  it('keeps a labeled room preview and direct routes when WebGL is unavailable', () => {
     visit();
-    expect(screen.getByText('3D is unavailable on this device')).toBeVisible();
+    expect(screen.getByRole('heading', { name: 'Explore the room' })).toBeVisible();
+    expect(
+      screen.getByRole('img', { name: 'Room preview: workspace, project wall, bookshelf and gym' }),
+    ).toBeVisible();
+    const preview = screen.getByRole('navigation', { name: 'Room preview destinations' });
+    expect(within(preview).getByRole('link', { name: /Library/ })).toHaveAttribute(
+      'href',
+      '/library',
+    );
+    expect(within(preview).getByRole('link', { name: /Projects/ })).toHaveAttribute(
+      'href',
+      '/projects',
+    );
     expect(screen.queryByText('概念参考 · 静态图片')).not.toBeInTheDocument();
     const quickLinks = screen.getByRole('navigation', { name: 'Quick links' });
     expect(within(quickLinks).getByRole('link', { name: 'Projects' })).toHaveAttribute(

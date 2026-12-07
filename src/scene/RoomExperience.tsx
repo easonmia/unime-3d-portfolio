@@ -1,7 +1,7 @@
 import { useLanguage } from '../i18n/language';
 // HTML 控制层与懒加载 WebGL 分离；禁用/失效时，普通页面仍完整可用。
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Button } from '../components/ui/Button';
+import { RoomPreview } from '../features/room-preview/RoomPreview';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { SceneBoundary } from './SceneBoundary';
 import { supportsWebGL } from './support';
@@ -144,18 +144,7 @@ export function RoomExperience() {
     setGeneration((n) => n + 1);
     setMode(supportsWebGL() ? 'webgl' : 'unavailable');
   }
-  const fallback = (
-    <div className={styles.fallback}>
-      <span className={styles.fallbackMark} aria-hidden="true">
-        ◇
-      </span>
-      <h2>{mode === 'plain' ? t('已切换为普通浏览') : t('当前设备未能启用 3D')}</h2>
-      <p>{t('你仍可以通过导航浏览作品、资源库和简历。三维场景是额外的探索方式。')}</p>
-      <Button variant="outline" onClick={retry}>
-        {t('重试 3D')}{' '}
-      </Button>
-    </div>
-  );
+  const fallback = <RoomPreview onRetry={retry} onContinue={() => setMode('plain')} />;
 
   return (
     <section
@@ -217,9 +206,7 @@ export function RoomExperience() {
             <SceneBoundary key={generation} fallback={fallback} onError={fail}>
               <Suspense
                 fallback={
-                  <div className={styles.loading} role="status">
-                    {t('正在布置房间…')}{' '}
-                  </div>
+                  <RoomPreview loading onRetry={retry} onContinue={() => setMode('plain')} />
                 }
               >
                 <RoomCanvas
