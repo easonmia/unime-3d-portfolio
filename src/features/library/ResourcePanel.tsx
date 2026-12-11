@@ -28,19 +28,34 @@ export function ResourcePanel({
           {resource.images && <p className={styles.note}>{resource.images.note[locale]}</p>}
         </>
       ) : (
-        resource[tab].map((section, index) => (
-          <section key={index} className={styles.story}>
-            <h2>{section.heading[locale]}</h2>
-            {section.body && <p>{section.body[locale]}</p>}
-            {section.points && (
+        <>
+          {' '}
+          {tab === 'readme' && resource.sourceFiles && (
+            <section className={styles.story}>
+              <h2>{locale === 'en' ? 'Source structure' : '主要文件结构'}</h2>
               <ul>
-                {section.points.map((point, i) => (
-                  <li key={i}>{point[locale]}</li>
+                {resource.sourceFiles.map((file) => (
+                  <li key={file}>
+                    <code>{file}</code>
+                  </li>
                 ))}
               </ul>
-            )}
-          </section>
-        ))
+            </section>
+          )}
+          {resource[tab].map((section, index) => (
+            <section key={index} className={styles.story}>
+              <h2>{section.heading[locale]}</h2>
+              {section.body && <p>{section.body[locale]}</p>}
+              {section.points && (
+                <ul>
+                  {section.points.map((point, i) => (
+                    <li key={i}>{point[locale]}</li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))}
+        </>
       )}
     </div>
   );

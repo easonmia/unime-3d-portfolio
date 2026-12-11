@@ -1,0 +1,56 @@
+{
+  "papillon-desktop": {
+    "source": "/Users/weipeisen/Documents/ChatGPT/\u4e2a\u4eba3d\u623f\u95f4\u7f51\u7ad9/public/media/library/papillon-desktop.png",
+    "sha256": "fa6194c013eb0d47dc68863768c0aaa4608c42d08ed0e8cbe6af3442a31168b6",
+    "originalBytes": 2435626,
+    "optimizedBytes": 411163
+  },
+  "papillon-mobile": {
+    "source": "/Users/weipeisen/Documents/ChatGPT/\u4e2a\u4eba3d\u623f\u95f4\u7f51\u7ad9/public/media/library/papillon-mobile.png",
+    "sha256": "c2cef4aeb2ed06a9f115a8b58e752efdc8bd720eb2b9b404a13902a21ce759d8",
+    "originalBytes": 2698654,
+    "optimizedBytes": 482079
+  },
+  "newsletter-desktop": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/promo-newsletter-popup/previews/promo-popup-desktop.png",
+    "sha256": "3c030a36026498dac148b2ca9abf5755ed4f969850ac71c6405db4eb57867d81",
+    "originalBytes": 2446542,
+    "optimizedBytes": 267018
+  },
+  "newsletter-mobile": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/promo-newsletter-popup/previews/promo-popup-mobile.png",
+    "sha256": "1a2b0562bb6dce8ce745d17ea0e508733d7eac5f33e97df5768648e54cc04979",
+    "originalBytes": 847542,
+    "optimizedBytes": 199455
+  },
+  "newsletter-teaser": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/promo-newsletter-popup/previews/promo-popup-teaser-card.png",
+    "sha256": "2213ca3b5b58b9143fd54f068194fb5f6033b561db9b8ff42f2bab46f279cef7",
+    "originalBytes": 65959,
+    "optimizedBytes": 18927
+  },
+  "cart-main": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-recommendations-bottom-peek.png",
+    "sha256": "b71d7f4c1b863dfd1bf23208b2aec9365cf439a95d1b60873ac49cbad4a94e9f",
+    "originalBytes": 38567,
+    "optimizedBytes": 66359
+  },
+  "cart-options-desktop": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-product-drawer-desktop.png",
+    "sha256": "ae9976d141fc262dfa5f98db5aa0073ab877baf348676442ef278032dfa3cec1",
+    "originalBytes": 139351,
+    "optimizedBytes": 196374
+  },
+  "cart-options-mobile": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-product-drawer-mobile.png",
+    "sha256": "016ed4b5f1d70e23d63b5935161afc103e74f3ba20d04621e7cbde21c81b20b1",
+    "originalBytes": 38992,
+    "optimizedBytes": 55543
+  },
+  "cart-threshold": {
+    "source": "/Users/weipeisen/Desktop/Code-\u4ee3\u7801\u76f8\u5173/Unime-nails/uni-horizon-nails-buttons-full-img-second/shopify-section-library/sections/unime-cart-drawer/previews/cart-threshold-glow-strong-comparison.png",
+    "sha256": "68b057e17be28a7ddd29645032d7609720ad6e1ae0422d05486f8347b12b6fac",
+    "originalBytes": 153324,
+    "optimizedBytes": 44758
+  }
+}

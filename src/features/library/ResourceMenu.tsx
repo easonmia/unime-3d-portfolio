@@ -76,6 +76,13 @@ export function ResourceMenu({
                 <div>
                   <h2>{item.title}</h2>
                   <p>{item.summary[locale]}</p>
+                  {!item.featured && (
+                    <small>
+                      {locale === 'en'
+                        ? 'Development record · preview pending'
+                        : '开发记录 · 预览待补充'}
+                    </small>
+                  )}
                 </div>
                 <span aria-hidden="true">↗</span>
               </Link>

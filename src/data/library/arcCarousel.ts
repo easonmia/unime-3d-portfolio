@@ -1,6 +1,11 @@
+import { sourceFile } from './evidence';
 import type { LibraryResource } from './types';
 
 export const arcCarousel: LibraryResource = {
+  featured: false,
+  tags: ['Pointer events', 'Video', 'Reduced motion'],
+  sourceFiles: ['sections/section-arc-drag-media-carousel.liquid'],
+  sourceUrl: sourceFile('sections/section-arc-drag-media-carousel.liquid'),
   slug: 'arc-drag-media-carousel',
   title: 'Arc Drag Media Carousel',
   category: 'sections',
@@ -10,8 +15,8 @@ export const arcCarousel: LibraryResource = {
     zh: '采用弧线构图的可拖拽媒体轮播。',
   },
   description: {
-    en: 'A recorded storefront pattern for exploring several images or videos through a draggable, layered carousel.',
-    zh: '通过可拖拽、分层的轮播来浏览多张图片或视频的店面交互记录。',
+    en: 'A source-reviewed development record for exploring several images or videos through a draggable, layered carousel.',
+    zh: '通过可拖拽、分层的轮播来浏览多张图片或视频的源码开发记录。',
   },
   readme: [
     {

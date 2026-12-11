@@ -18,7 +18,9 @@ export function LibraryPage() {
         {c.github} ↗
       </a>
       {(['sections', 'components', 'snippets', 'docs'] as const).map((category) => {
-        const items = resources.filter((resource) => resource.category === category);
+        const items = resources.filter(
+          (resource) => resource.category === category && resource.featured,
+        );
         return items.length ? (
           <section key={category} aria-label={category}>
             <p className={styles.category}>
@@ -31,6 +33,24 @@ export function LibraryPage() {
           </section>
         ) : null;
       })}
+      <section
+        aria-label={locale === 'en' ? 'Development records' : '开发记录'}
+        className={styles.records}
+      >
+        <h2>{locale === 'en' ? 'Development records' : '开发记录'}</h2>
+        <p>
+          {locale === 'en'
+            ? 'Source reviewed; visual evidence still being documented.'
+            : '已核对源码，视觉材料仍在补充。'}
+        </p>
+        {resources
+          .filter((resource) => !resource.featured)
+          .map((resource) => (
+            <p key={resource.slug}>
+              <Link to={`/library/${resource.slug}`}>{resource.title} →</Link>
+            </p>
+          ))}
+      </section>
       <Link to="/" className={styles.back}>
         {locale === 'en' ? 'Back to the room' : '回到房间'} →
       </Link>

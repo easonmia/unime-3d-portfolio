@@ -19,9 +19,7 @@ export function ProjectLinks({ projectId }: { projectId: string }) {
         <a href={website} target="_blank" rel="noreferrer">
           {c.website} ↗
         </a>
-      ) : (
-        <span className={styles.pending}>{c.websitePending}</span>
-      )}
+      ) : null}
     </div>
   );
 }

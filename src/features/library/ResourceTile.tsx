@@ -14,12 +14,12 @@ export function ResourceTile({ resource }: { resource: LibraryResource }) {
     >
       {resource.images ? (
         <img
-          src={resource.images.desktop}
+          src={resource.media?.[0]?.thumbnail ?? resource.images.desktop}
           alt=""
           loading="lazy"
           decoding="async"
-          width="1672"
-          height="941"
+          width={resource.media?.[0]?.width ?? 1672}
+          height={resource.media?.[0]?.height ?? 941}
         />
       ) : (
         <div className={styles.previewMissing}>{readerCopy[locale].previewPending}</div>
@@ -30,6 +30,14 @@ export function ResourceTile({ resource }: { resource: LibraryResource }) {
           {resource.title} <span aria-hidden="true">↗</span>
         </h2>
         <p>{resource.summary[locale]}</p>
+        <ul className={styles.tags} aria-label={locale === 'en' ? 'Technologies' : '技术标签'}>
+          {resource.tags?.map((tag) => (
+            <li key={tag}>{tag}</li>
+          ))}
+        </ul>
+        {resource.images && (
+          <small className={styles.evidence}>{resource.images.label[locale]}</small>
+        )}
       </div>
     </Link>
   );
