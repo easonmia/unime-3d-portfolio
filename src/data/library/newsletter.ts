@@ -1,13 +1,22 @@
+import { previewAsset, sourceDirectory } from './evidence';
 import type { LibraryResource } from './types';
 
 export const newsletter: LibraryResource = {
+  featured: true,
+  tags: ['Liquid', 'Dialog lifecycle', 'Customer form'],
+  sourceFiles: [
+    'source/unime-promo-popup.liquid',
+    'source/unime-promo-popup.css',
+    'source/unime-promo-popup.js',
+  ],
+  sourceUrl: sourceDirectory('shopify-section-library/sections/promo-newsletter-popup'),
   slug: 'newsletter-popup',
   title: 'Newsletter Popup',
   category: 'sections',
   project: 'unime-nail',
   summary: {
-    en: 'A campaign popup with a quieter second invitation.',
-    zh: '关闭后仍保留轻量入口的订阅优惠弹窗。',
+    en: 'Configurable newsletter popup with a floating teaser and campaign-aware display controls.',
+    zh: '带浮动 teaser 与活动展示控制的可配置订阅弹窗。',
   },
   description: {
     en: 'A homepage newsletter invitation that becomes a floating teaser after dismissal, keeping the campaign available without immediately reopening the popup.',
@@ -38,6 +47,20 @@ export const newsletter: LibraryResource = {
         },
       ],
     },
+    {
+      heading: { en: 'State lifecycle', zh: '状态变化' },
+      body: {
+        en: 'Popup → dismiss → floating teaser → reopen. Campaign-specific storage keys separate promotions; configured delay and session/local storage control frequency. Native dialog behavior supports Escape and focus; AbortController cleans up repeated section initialization.',
+        zh: '弹窗 → 关闭 → 浮动 teaser → 重新打开。按活动生成存储键，结合延迟和 session/local storage 控制频率；原生 dialog 处理 Escape 与焦点，AbortController 清理重复初始化的事件。',
+      },
+    },
+    {
+      heading: { en: 'Merchant settings and reuse', zh: '配置与复用' },
+      body: {
+        en: 'Section-level settings expose imagery, copy, campaign key, delay, dismissal frequency, teaser position and colors. Shopify customer form responses determine success/errors; this portfolio shows static images, not a working signup form.',
+        zh: 'Section 级设置提供图片、文案、活动标识、延迟、关闭频率、teaser 位置和颜色。成功/错误由 Shopify customer form 返回决定；本作品集展示静态图片，不执行真实订阅。',
+      },
+    },
   ],
   notes: [
     {
@@ -54,6 +77,18 @@ export const newsletter: LibraryResource = {
         zh: 'Shopify 管理客户表单；折扣有效性与欢迎邮件取决于后台服务配置，主题本身不生成折扣码或发送邮件。实际主题联调及交互录屏仍待补充。',
       },
     },
+  ],
+  media: [
+    previewAsset('newsletter-desktop', { en: 'Desktop popup', zh: '桌面弹窗' }),
+    previewAsset('newsletter-mobile', { en: 'Mobile popup', zh: '手机弹窗' }),
+    previewAsset(
+      'newsletter-teaser',
+      { en: 'Floating teaser', zh: '关闭后的浮动 teaser' },
+      {
+        en: 'Static local preview of the invitation after dismissal. Clicking this picture does not submit a form or reopen a popup.',
+        zh: '关闭后邀请入口的静态本地预览，图片不会提交表单或重新打开弹窗。',
+      },
+    ),
   ],
   images: {
     desktop: '/media/library/newsletter-desktop.png',

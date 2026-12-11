@@ -4,6 +4,7 @@ import type { ProjectDefinition } from './types';
 // Add the role, video and public links here when supplied.
 export const unimeProject: ProjectDefinition = {
   id: 'unime-nail',
+  websiteUrl: 'https://unimenails.com/',
   title: 'Unime Nail',
   category: { en: 'Shopify / E-commerce', zh: 'Shopify / 电商' },
   progress: 'in-progress',

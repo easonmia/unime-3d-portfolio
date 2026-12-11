@@ -81,10 +81,12 @@ it('keeps missing media honest and does not invent a carousel preview', () => {
   expect(screen.queryByRole('img')).toBeNull();
 });
 
-it('links to full project information and renders the absent website as text only', async () => {
+it('links resources to the full project and its supplied public website', async () => {
   const view = visit('/library/papillon-garden');
-  expect(screen.getByText('Project website — coming soon')).toBeVisible();
-  expect(screen.queryByRole('link', { name: /Project website/ })).toBeNull();
+  expect(screen.getByRole('link', { name: /Visit project website/ })).toHaveAttribute(
+    'href',
+    'https://unimenails.com/',
+  );
   await userEvent.click(screen.getByRole('link', { name: 'View full project' }));
   expect(screen.getByRole('heading', { level: 1, name: 'Unime Nail' })).toBeVisible();
   expect(document.title).toBe('Unime Nail · Unime Website Studio');
@@ -96,7 +98,7 @@ it('links to full project information and renders the absent website as text onl
   ]) {
     expect(screen.getByRole('link', { name: `Open ${title}` })).toBeVisible();
   }
-  expect(screen.getByText('Project website — coming soon')).toBeVisible();
+  expect(screen.queryByText('Project website — coming soon')).toBeNull();
   view.unmount();
   for (const legacyPath of ['/projects/unime-nails', '/projects/unimi-now']) {
     const legacyView = visit(legacyPath);
@@ -123,4 +125,43 @@ it('recovers unknown resource routes with a real not-found page', () => {
       name: 'This room has not been built yet',
     }),
   ).toBeVisible();
+});
+
+it('features only evidence-backed entries and keeps the carousel as a text development record', () => {
+  visit('/library');
+  const records = screen.getByRole('region', { name: 'Development records' });
+  expect(within(records).getByRole('link', { name: /Arc Drag/ })).toHaveAttribute(
+    'href',
+    '/library/arc-drag-media-carousel',
+  );
+  expect(within(records).queryByRole('img')).toBeNull();
+  expect(screen.getAllByRole('link', { name: /^Open / })).toHaveLength(3);
+  expect(screen.queryByText('Page Menu')).toBeNull();
+});
+it('shows a cart overview first and allows keyboard selection of subsequent product states', async () => {
+  visit('/library/cart-drawer');
+  expect(screen.getByRole('img', { name: 'Cart overview' })).toHaveAttribute(
+    'src',
+    '/media/library/optimized/cart-main.jpg',
+  );
+  const option = screen.getByRole('button', { name: 'Mobile variant selection' });
+  option.focus();
+  await userEvent.keyboard('{Enter}');
+  expect(option).toHaveAttribute('aria-pressed', 'true');
+  expect(screen.getByRole('img', { name: 'Mobile variant selection' })).toBeVisible();
+  await userEvent.click(screen.getByRole('tab', { name: 'README' }));
+  expect(screen.getByRole('tabpanel')).toHaveTextContent('component-cart-items.js');
+  expect(screen.getByRole('link', { name: /View reviewed source/ })).toHaveAttribute(
+    'href',
+    expect.stringContaining('/25c7c297a4c3eb7c36a764eed19f60465b941bf3/'),
+  );
+});
+it('labels newsletter teaser as static evidence and preserves documentation when an image fails', async () => {
+  visit('/library/newsletter-popup');
+  await userEvent.click(screen.getByRole('button', { name: 'Floating teaser' }));
+  expect(screen.getByText(/Static local preview/)).toBeVisible();
+  fireEvent.error(screen.getByRole('img', { name: 'Floating teaser' }));
+  expect(screen.getByText('Image could not load')).toBeVisible();
+  await userEvent.click(screen.getByRole('button', { name: 'Desktop popup' }));
+  expect(screen.getByRole('img', { name: 'Desktop popup' })).toBeVisible();
 });

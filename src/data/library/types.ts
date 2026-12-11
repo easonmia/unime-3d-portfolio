@@ -7,7 +7,20 @@ export interface ResourceStory {
   body?: Localized;
   points?: readonly Localized[];
 }
+export interface ResourceAsset {
+  src: string;
+  thumbnail: string;
+  width: number;
+  height: number;
+  title: Localized;
+  note?: Localized;
+}
 export interface LibraryResource {
+  featured?: boolean;
+  tags?: readonly string[];
+  sourceUrl?: string;
+  sourceFiles?: readonly string[];
+  media?: readonly ResourceAsset[];
   slug: string;
   title: string;
   category: LibraryCategory;

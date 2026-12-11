@@ -1,0 +1,56 @@
+{
+  "papillon-desktop": {
+    "src": "/media/library/optimized/papillon-desktop.jpg",
+    "thumbnail": "/media/library/optimized/papillon-desktop-thumb.jpg",
+    "width": 1600,
+    "height": 900
+  },
+  "papillon-mobile": {
+    "src": "/media/library/optimized/papillon-mobile.jpg",
+    "thumbnail": "/media/library/optimized/papillon-mobile-thumb.jpg",
+    "width": 900,
+    "height": 1600
+  },
+  "newsletter-desktop": {
+    "src": "/media/library/optimized/newsletter-desktop.jpg",
+    "thumbnail": "/media/library/optimized/newsletter-desktop-thumb.jpg",
+    "width": 1600,
+    "height": 1018
+  },
+  "newsletter-mobile": {
+    "src": "/media/library/optimized/newsletter-mobile.jpg",
+    "thumbnail": "/media/library/optimized/newsletter-mobile-thumb.jpg",
+    "width": 728,
+    "height": 1540
+  },
+  "newsletter-teaser": {
+    "src": "/media/library/optimized/newsletter-teaser.jpg",
+    "thumbnail": "/media/library/optimized/newsletter-teaser-thumb.jpg",
+    "width": 690,
+    "height": 184
+  },
+  "cart-main": {
+    "src": "/media/library/optimized/cart-main.jpg",
+    "thumbnail": "/media/library/optimized/cart-main-thumb.jpg",
+    "width": 1600,
+    "height": 868
+  },
+  "cart-options-desktop": {
+    "src": "/media/library/optimized/cart-options-desktop.jpg",
+    "thumbnail": "/media/library/optimized/cart-options-desktop-thumb.jpg",
+    "width": 1440,
+    "height": 1000
+  },
+  "cart-options-mobile": {
+    "src": "/media/library/optimized/cart-options-mobile.jpg",
+    "thumbnail": "/media/library/optimized/cart-options-mobile-thumb.jpg",
+    "width": 390,
+    "height": 844
+  },
+  "cart-threshold": {
+    "src": "/media/library/optimized/cart-threshold.jpg",
+    "thumbnail": "/media/library/optimized/cart-threshold-thumb.jpg",
+    "width": 674,
+    "height": 470
+  }
+}

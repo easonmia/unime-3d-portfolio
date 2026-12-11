@@ -48,6 +48,7 @@ export const digitalRoomProject: ProjectDefinition = {
 
 export const loadplanProject: ProjectDefinition = {
   id: 'loadplan-studio',
+  websiteUrl: 'https://uniloadplan.unimestudio.com/',
   title: 'LOADPLAN Studio',
   cover: '/media/projects/loadplan-cover.jpg',
   category: { en: '3D planning tool', zh: '3D 规划工具' },

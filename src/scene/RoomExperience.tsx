@@ -54,7 +54,8 @@ export function RoomExperience() {
     !more &&
     params.get('sale') !== '1' &&
     !['completed', 'in-progress'].includes(params.get('status') ?? '');
-  const showScene = mode === 'webgl' && (!projectRoute || gallerySpatial);
+  // Narrow readers use HTML directly, without waiting for or allocating the room renderer.
+  const showScene = mode === 'webgl' && (!projectRoute || gallerySpatial) && (!reading || wide);
   const galleryPanel = useRef<HTMLDivElement>(null);
   const galleryPlaque = useRef<HTMLSpanElement>(null);
   const [generation, setGeneration] = useState(0);

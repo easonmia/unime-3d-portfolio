@@ -30,9 +30,9 @@ it('opens project media, retains the case study and returns through the gallery'
   const user = userEvent.setup();
   await user.click(screen.getByRole('link', { name: 'Explore Unime Nail' }));
   expect(screen.getByRole('heading', { name: 'Unime Nail', level: 1 })).toHaveFocus();
-  expect(screen.getByText('Project website — coming soon')).toBeVisible();
+  expect(screen.queryByText('Project website — coming soon')).toBeNull();
   expect(screen.getByRole('button', { name: 'Video' })).toBeDisabled();
-  expect(screen.getByRole('button', { name: 'Website' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Website' })).toBeEnabled();
   expect(document.querySelector('video, iframe')).toBeNull();
   await user.click(screen.getByRole('button', { name: 'Show newsletter popup' }));
   expect(screen.getByRole('img', { name: 'Newsletter Popup desktop preview' })).toBeVisible();
@@ -65,4 +65,13 @@ it('opens other projects inside the gallery and leaves room for future work', as
   expect(screen.getByText('More projects will appear here as they are added.')).toBeVisible();
   await user.keyboard('{Escape}');
   expect(screen.getByRole('link', { name: 'Explore LOADPLAN Studio' })).toBeVisible();
+});
+
+it('offers the supplied load planning website from its project', async () => {
+  visit('/projects/loadplan-studio');
+  await userEvent.click(screen.getByRole('button', { name: 'Website' }));
+  expect(screen.getByRole('link', { name: /Visit project website/ })).toHaveAttribute(
+    'href',
+    'https://uniloadplan.unimestudio.com/',
+  );
 });

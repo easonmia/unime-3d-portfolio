@@ -222,3 +222,33 @@
     background: var(--color-surface);
   }
 }
+.devices {
+  flex-wrap: wrap;
+}
+.source {
+  margin-top: var(--space-4);
+  font-size: 0.75rem;
+  p {
+    margin-top: var(--space-2);
+    color: var(--color-text-muted);
+  }
+}
+.story code {
+  overflow-wrap: anywhere;
+}
+.reader[data-spatial='true'] .visual {
+  overflow-y: auto;
+}
+.artwork > a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: 0.75rem;
+}
+// Long images and captions must keep their natural height inside the book's scroll area.
+.visual > * {
+  flex-shrink: 0;
+}
+.artwork {
+  flex: none;
+}

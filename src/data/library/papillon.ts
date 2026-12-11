@@ -1,13 +1,21 @@
+import { previewAsset, sourceDirectory } from './evidence';
 import type { LibraryResource } from './types';
 
 export const papillon: LibraryResource = {
+  featured: true,
+  tags: ['Liquid', 'Responsive artwork', 'Accessible CTA'],
+  sourceFiles: [
+    'source/sections/unime-papillon-garden.liquid',
+    'source/assets/unime-papillon-garden.css',
+  ],
+  sourceUrl: sourceDirectory('shopify-section-library/sections/unime-papillon-garden'),
   slug: 'papillon-garden',
   title: 'Papillon Garden',
   category: 'sections',
   project: 'unime-nail',
   summary: {
-    en: 'A responsive campaign section for Shopify.',
-    zh: '适配桌面和手机的 Shopify 宣传区块。',
+    en: 'Responsive campaign section with separate desktop and mobile artwork and an editable HTML CTA.',
+    zh: '使用独立桌面、手机素材与可编辑 HTML CTA 的响应式宣传 Section。',
   },
   description: {
     en: 'A collection-launch composition that keeps the artwork intentional on both desktop and mobile, with a configurable call to action.',
@@ -38,6 +46,20 @@ export const papillon: LibraryResource = {
         },
       ],
     },
+    {
+      heading: { en: 'Implementation and configuration', zh: '实现与配置' },
+      body: {
+        en: 'Liquid renders separate background and transparent text-art layers with responsive image fallbacks. Section schema exposes the four artwork slots, CTA label/link/screen-reader label, width mode and optional entrance motion. The CTA is HTML; the button drawn in the campaign artwork is not interactive.',
+        zh: 'Liquid 渲染独立背景与透明文字图层，并提供跨端素材回退。Schema 配置四个图片位、CTA 文字/链接/屏幕阅读器标签、宽度模式和可选入场动效。CTA 由 HTML 实现，宣传图中绘制的按钮不可点击。',
+      },
+    },
+    {
+      heading: { en: 'Reusable structure', zh: '可复用结构' },
+      body: {
+        en: 'Section-scoped CSS separates campaign identity from the accessible link. Replace campaign artwork and CTA settings without changing the host template. A final authorized Shopify preview is needed to verify crops and focus behavior.',
+        zh: '局部 CSS 将宣传视觉与可访问链接分开。替换素材和 CTA 配置即可复用于其他活动；实际裁切和焦点行为仍需在获授权的 Shopify 预览中验证。',
+      },
+    },
   ],
   notes: [
     {
@@ -54,6 +76,10 @@ export const papillon: LibraryResource = {
         zh: '在实际主题中复查图片裁切、按钮单行显示与装饰动效。目前展示原始宣传设计图，并非线上店面截图。',
       },
     },
+  ],
+  media: [
+    previewAsset('papillon-desktop', { en: 'Desktop artwork', zh: '桌面宣传设计图' }),
+    previewAsset('papillon-mobile', { en: 'Mobile artwork', zh: '手机宣传设计图' }),
   ],
   images: {
     desktop: '/media/library/papillon-desktop.png',

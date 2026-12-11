@@ -7,7 +7,8 @@ import { ResourcePanel } from './ResourcePanel';
 import { readerCopy } from './copy';
 import styles from './ResourceReader.module.scss';
 import { menuTitles } from '../../data/library/config';
-import { ResourceMedia } from './ResourceMedia';
+import { ResourceGallery } from './ResourceGallery';
+import { reviewedSourceNote } from '../../data/library/evidence';
 import { ProjectLinks } from './ProjectLinks';
 
 // Content is semantic HTML; the scene renders the actual cover and paper behind it.
@@ -24,7 +25,6 @@ export function ResourceReader({
   const c = readerCopy[locale];
   const category = resource.category.charAt(0).toUpperCase() + resource.category.slice(1);
   const [tab, setTab] = useState<ReaderTab>('preview');
-  const [device, setDevice] = useState<'desktop' | 'mobile'>('desktop');
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     heading.current?.focus({ preventScroll: true });
@@ -57,23 +57,13 @@ export function ResourceReader({
           <h1 id="resource-title" ref={heading} tabIndex={-1}>
             {resource.title}
           </h1>
-          <ResourceMedia resource={resource} device={device} />
-          {resource.images && (
-            <div
-              role="group"
-              aria-label={locale === 'en' ? 'Artwork format' : '图片画幅'}
-              className={styles.devices}
-            >
-              {(['desktop', 'mobile'] as const).map((value) => (
-                <button
-                  type="button"
-                  key={value}
-                  aria-pressed={device === value}
-                  onClick={() => setDevice(value)}
-                >
-                  {c[value]}
-                </button>
-              ))}
+          <ResourceGallery key={resource.slug} resource={resource} />
+          {resource.sourceUrl && (
+            <div className={styles.source}>
+              <a href={resource.sourceUrl} target="_blank" rel="noreferrer">
+                {locale === 'en' ? 'View reviewed source' : '查看已核对源码'} ↗
+              </a>
+              <p>{reviewedSourceNote[locale]}</p>
             </div>
           )}
           <ProjectLinks projectId={resource.project} />
